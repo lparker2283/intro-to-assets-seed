@@ -117,6 +117,8 @@ This is a better setup for the filters tap than the original, and it is what the
 
 > Uploading another? Open Advanced and clear the tag box first. It remembers the last file's tags.
 
+I saw this only with automated typing (IMG_4823 arrived carrying the previous upload's dog, kibble, hero tags, which I never typed for it). Worth one manual check before the line goes in.
+
 **F4. Course 3, Studio first open.** A "Make Every Image Its Best Version" pop-up covers Studio the first time. Add: "First time here? Select Skip for Now." Edit opens straight into Resize & Crop with Auto Crop already chosen. Aspect Ratio choices are Custom, Portrait (9:16), Portrait (3:4), Square (1:1), Wide (16:9), Landscape (4:3).
 
 **F5. Course 3, saving the copy.** The Save Asset As box pre-fills "Copy of biscuit-adoption". The new asset lands in the original's folder and copies its tags and fields, including Approval status. Add:

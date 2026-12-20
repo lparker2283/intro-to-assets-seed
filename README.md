@@ -21,6 +21,6 @@ The photos themselves are not in this repo yet. They are stored in Cloudinary an
 
 1. Create folders: Puppy food, Adoption, Brand, Cat toys.
 2. Create three structured metadata fields (single-selection lists): Approval status, Product line, Asset usage. Values are in `docs/seed-plan.md`.
-3. For each row in `seed-manifest.csv`: open the folder, click Upload, choose Web Address, paste the asset's link from `FINISHED.md`, then rename it and fill in tags and fields.
+3. For each row in `seed-manifest.csv`: open the folder in Folders view and click Upload. Open Advanced, type the asset name in Public ID, then click into the tag box. Clear any tags left from the previous upload (the widget remembers them) and add this asset's tags. Then choose Web Address, paste the asset's link from `FINISHED.md` and press Enter. Fill in the three fields afterwards with the bulk Edit Structured Metadata dialog. Tested Dec 20, 2026; see `docs/decision-and-test-log.md`.
 4. Replace `puppy-kibble-hero` once (old-logo file first, then the new-logo file) so its Last replaced date differs from Created.
 5. Create the two collections listed in `docs/seed-plan.md`.

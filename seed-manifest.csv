@@ -1,0 +1,21 @@
+name,folder,product_line,asset_usage,approval_status,tags,source,made_how,used_in,notes
+puppy-kibble-hero,Puppy food,Puppy food,Web hero,Approved,puppy; kibble; hero,P1,"P1 cropped 16:9 + logo. Upload with 2025 logo, then Replace with 2026 logo","C1 hook, practice answer","Replaced once during seeding (2025 logo, then 2026 logo) so Last replaced differs from Created. Not replaced again in Course 2"
+puppy-kibble-hero-alt,Puppy food,Puppy food,Web hero,In review,puppy; kibble; hero,P2,P2 cropped 16:9 + 2026 logo,C1 practice decoy,"Right product and usage, wrong status"
+puppy-kibble-social-1x1,Puppy food,Puppy food,Social,Approved,puppy; kibble; social,P1,P1 cropped 1:1 + 2026 logo,C1 library; C2 folder view,Must NOT come back for the search 'kibble hero'
+puppy-kibble-email-banner,Puppy food,Puppy food,Email banner,Approved,puppy; kibble; email,P1,P1 cropped 3:1 + 2026 logo,"C1 library, warmup Q1; C2 folder view",Must NOT come back for the search 'kibble hero'
+adult-kibble-hero,Home,Adult dog food,Web hero,Approved,dog; kibble; hero,P3,P3 cropped 16:9 + 2026 logo,C1 practice decoy,"Right usage, wrong product"
+cat-toy-hero,Cat toys,Cat toys,Web hero,Approved,cat; toy; hero,P4,P4 cropped 16:9 + 2026 logo,C1 library; C1 check Q1,
+adopt-fisher-social,Adoption,Adoption,Social,Needs revision,dog; adoption; fisher,P5,"P5 cropped 1:1, 'Adopt Fisher' text",C1 library; C2 and C3 Adoption folder,
+store-logo-2026,Brand,Brand,Logo,Approved,logo; brand,L2,"Drawn: current logo, PNG with transparency",C1 library,
+store-logo-2025,Brand,Brand,Logo,Approved,logo; brand,L1,Drawn: retired logo,C1 library,"Retired but still marked Approved, on purpose"
+kibble_hero_Final_Final_v2,Home,,,,,P1,"P1, different crop, 2025 logo","C1 hook, practice decoy","No fields, no tags"
+kibble-hero-NEW-use-this,Home,,,,,P2,"P2, different crop, 2025 logo","C1 hook, practice decoy","No fields, no tags"
+IMG_4823,Home,,,,,P6,"Straight photo, untouched",C1 hook and library; C2 hook,"No fields, no tags. C2 opens its empty Metadata tab"
+adoption-banner,Adoption,Adoption,Web hero,Approved,adoption; banner,P7,"P7 cropped 3:1 + 2026 logo, soft focus on purpose","C1 warmup Q2; C2 Adoption folder, replace practice (tap 6), check Q1",Seeded soft. The learner replaces it with uploads/adoption-banner-sharper.jpg in Course 2
+biscuit-adoption,Adoption,Adoption,Social,In review,biscuit; adoption,B1,"Straight photo, 3:2, dog left of centre","C2 practice (learner uploads it); C3 hook, fit practice, Studio",In a read-only demo account this is pre-seeded. In an editable test it is uploaded during Course 2. In the shared set
+biscuit-adoption-square,Adoption,Adoption,Social,Approved,biscuit; adoption,B1,"Made in Studio from biscuit-adoption: 1:1, Auto Crop, Save Asset > New Asset",C3 Studio practice result,"Created during the Course 3 test, not uploaded. In the shared set"
+biscuit-portrait,Adoption,Adoption,Social,Approved,biscuit; adoption,B2,"Straight photo, dog centred",C3 fit practice (story 9:16); collection,In the shared set
+biscuit-play,Adoption,Adoption,Social,Approved,biscuit; adoption,B3,Straight photo,C3 collection,In the shared set. One of the two that may still change
+biscuit-with-toy,Adoption,Adoption,Social,Approved,biscuit; adoption,B4,Straight photo,C3 collection,In the shared set. One of the two that may still change
+biscuit-walk,Adoption,Adoption,Social,Approved,biscuit; adoption,B6,Straight photo,C3 collection,In the shared set. Added so the set has six approved photos
+biscuit-new-home,Adoption,Adoption,Social,In review,biscuit; adoption,B5,Straight photo,C3 sort request 3,"In review, so NOT in the shared set"

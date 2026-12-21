@@ -2,7 +2,7 @@
 
 Practice library for the three-course Cloudinary Academy series "Intro to Assets" (Find the Right Asset; Add It and Keep It Current; Make It Fit and Send It).
 
-The shop is fictional: **Thistle & Tail**, a pet supply store. Every photo is AI-generated and the logos are drawn for this pack, so there are no third-party rights to clear. See `ATTRIBUTION.md`.
+The shop is fictional: **Blep Pet Supply**. Every photo is AI-generated and the logos are drawn for this pack, so there are no third-party rights to clear. See `ATTRIBUTION.md`.
 
 ## What is here
 

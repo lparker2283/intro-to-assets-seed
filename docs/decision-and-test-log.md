@@ -150,3 +150,32 @@ Smaller facts confirmed: folder roles on Free are Manager, Contributor, Viewer, 
 3. **Public link.** If you want Course 3's share step tested end to end, say yes to creating a public link for Biscuit adoption set. I will turn it off afterwards if you want.
 4. **biscuit-adoption-square status.** Leave it In review (what the product did) or set it to Approved (what the manifest planned).
 5. **Seven suffixed public IDs.** Fine for learners. If the DevRel demo account will be built from this repo, upload by the method in the README so the IDs come out clean.
+
+## Dec 21, 2026: checklist for the builds (supersedes F7 and F8 above)
+
+I reread the Course 2 and 3 builds. The role scaffolding is already there: tap 3 checks the learner's role in their own account, and tap 7 (Now you try) has stuck notes. So Course 3 needs no new branches. It needs existing notes sharpened, because some guard against the wrong failure. Practice in the middle of each course is simulated in the lesson, so finding F2 (read-only users cannot see Home) only matters for whoever builds a real shared demo account.
+
+### Course 3
+
+| # | Where | Says now | Seen as a Viewer | Change to |
+| --- | --- | --- | --- | --- |
+| C3-1 | Tap 3, role table | "Download an edited copy without saving: To confirm" | Studio opens, the crop works, the download icon is live. Not clicked, so the download itself is unconfirmed | "Any role that can open Studio", after one manual click to confirm |
+| C3-2 | Tap 3, role table | "Share a collection with a public link: May need a sharing role" | Share Public Link is absent from the collection menu | "Needs a sharing role. Viewers don't have it" |
+| C3-3 | Tap 7, step 1 | "Open any asset's ⋮ menu, then Edit." | A promo pop-up covers Studio on first open | Add: "First time? Select Skip for Now." |
+| C3-4 | Tap 7, before step 4 | (no step) | Add to Collection only lists collections that already exist | New step: "On the Collections page, create a collection." |
+| C3-5 | Tap 7, stuck note | "Link won't open for others?" | The earlier failure is that there is no Share Public Link to click | Retitle: "No Share Public Link in your menu?" Keep the ask-your-admin text. Keep the won't-open case as a second line |
+| C3-6 | Tap 7, step 3 | "Download it with the download icon, or Save Asset, then New Asset. Never Overwrite Original." | A saved copy inherits tags, fields and approval status | Add: "Your copy keeps the original's approval status. Check it before you share." |
+
+The tap 3 probe, "Do you see Edit?", stays. A Viewer does see Edit, and the "yes" screen already warns that saving may be blocked.
+
+### Courses 1 and 2
+
+| # | Where | Change |
+| --- | --- | --- |
+| C1-1 | Course 1, search practice | Fix the "five results" line and the results mock (finding F1) |
+| C1-2 | Course 1, tap 7 | Add: "Nothing here? Ask your admin to share a folder with you." A user with no shared folder opens an empty library |
+| C2 | Course 2 | Nothing required. The Upload check and "Can't upload?" note matched what the read-only user saw. Optional tag-box caution (F3) once checked by hand |
+
+### Open question for Jen or DevRel
+
+What role do learners hold by default in a team account? Environment access and role are separate settings, so "one environment" does not settle it. The notes above are written so the course works either way.

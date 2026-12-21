@@ -179,3 +179,18 @@ The tap 3 probe, "Do you see Edit?", stays. A Viewer does see Edit, and the "yes
 ### Open question for Jen or DevRel
 
 What role do learners hold by default in a team account? Environment access and role are separate settings, so "one environment" does not settle it. The notes above are written so the course works either way.
+
+## Dec 21, 2026: shop renamed to Blep Pet Supply
+
+"Thistle & Tail" is retired. Earlier sections of this log still use the old name where they describe what was true at the time.
+
+| # | Decision | Why |
+| --- | --- | --- |
+| 15 | New name: Blep Pet Supply. Both logos show a face with its tongue out. 2025 is a brown round badge with a serif wordmark; 2026 is a teal tile with ears and a lowercase wordmark | Lindsey's pick. Zoomies was the first choice but is a live registered mark for pet retail stores (Zoomies, LLC), so it was dropped |
+| 16 | Name check for Blep: one web search found no pet shop or registered mark. That is not a clearance | Flag for whoever approves published Cloudinary material |
+| 17 | New logo files have new public IDs in `dmj5ft7f8` (`blep-logo-2025`, `blep-logo-2026`, and `-badge` versions). The four Thistle & Tail files are still there, unused | New IDs avoid stale cached copies of the old overlays |
+| 18 | Badge overlay widths in `FINISHED.md` were scaled down (2026 by about 0.73, 2025 by about 0.92) | The new badges are narrower than the old ones; this keeps the logo the same height on each photo |
+| 19 | Ten assets in `dvkbwmd6l` were swapped with Replace: kibble_hero_Final_Final_v2, kibble-hero-NEW-use-this, adult-kibble-hero, puppy-kibble-hero-alt, puppy-kibble-social-1x1, puppy-kibble-email-banner, adopt-fisher-social, cat-toy-hero, store-logo-2025, store-logo-2026 | Replace keeps name, tags, fields and collection membership. Each now has one older Thistle & Tail version in its Version History |
+| 20 | puppy-kibble-hero and adoption-banner still carry the Thistle & Tail logo | A Replace would give each a third version and muddy the "old, then new" history the courses rely on. The clean fix is delete and re-upload, which needs Lindsey's explicit yes |
+
+`logos/make_logos.py` redraws all four logo files.

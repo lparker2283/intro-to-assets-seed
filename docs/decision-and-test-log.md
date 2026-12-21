@@ -191,6 +191,18 @@ What role do learners hold by default in a team account? Environment access and 
 | 17 | New logo files have new public IDs in `dmj5ft7f8` (`blep-logo-2025`, `blep-logo-2026`, and `-badge` versions). The four Thistle & Tail files are still there, unused | New IDs avoid stale cached copies of the old overlays |
 | 18 | Badge overlay widths in `FINISHED.md` were scaled down (2026 by about 0.73, 2025 by about 0.92) | The new badges are narrower than the old ones; this keeps the logo the same height on each photo |
 | 19 | Ten assets in `dvkbwmd6l` were swapped with Replace: kibble_hero_Final_Final_v2, kibble-hero-NEW-use-this, adult-kibble-hero, puppy-kibble-hero-alt, puppy-kibble-social-1x1, puppy-kibble-email-banner, adopt-fisher-social, cat-toy-hero, store-logo-2025, store-logo-2026 | Replace keeps name, tags, fields and collection membership. Each now has one older Thistle & Tail version in its Version History |
-| 20 | puppy-kibble-hero and adoption-banner still carry the Thistle & Tail logo | A Replace would give each a third version and muddy the "old, then new" history the courses rely on. The clean fix is delete and re-upload, which needs Lindsey's explicit yes |
+| 20 | puppy-kibble-hero and adoption-banner were deleted and uploaded fresh (Lindsey approved), each as the older file first and then a Replace. Each now has exactly two versions, both Blep | A Replace on the old assets would have left Thistle & Tail versions in the history the courses point at |
+| 21 | The new puppy-kibble-hero has the public ID `puppy_kibble_hero` (underscores); its display name is unchanged | See finding F9. Re-using the old public ID brought the deleted asset's versions back |
+| 22 | Tags and fields for those two were typed in the Metadata tab after upload, not in the upload window | Avoids the leftover-tags problem in F3 |
 
 `logos/make_logos.py` redraws all four logo files.
+
+### Found while doing the swap
+
+**F9. Deleting an asset does not clear its history.** With backup on, I deleted puppy-kibble-hero and uploaded a new file under the same public ID. Version History showed three versions: the new one and both deleted ones, with the original Created date. A different public ID gave a clean history. Worth knowing for any lesson that says "delete it and start over", and for whoever builds the demo account.
+
+**F10. Delete has an Undo.** After Delete, a toast reads "Asset deleted." with an Undo link for a few seconds. The confirmation box names the asset ("Are you sure you want to delete the 'puppy-kibble-hero' asset?").
+
+**F11. Free accounts show an upgrade pop-up.** A "Choose your plan" box appeared once over the Media Library with no action from me. Learners on Free may meet it mid-lesson; "Not now" or the X closes it.
+
+One thing that got weaker: the two rebuilt assets were uploaded and replaced a minute apart (hero 2:53 pm then 2:54 pm; banner both 2:57 pm), so Created and Last replaced now differ by a minute or less. Course 1 asks the learner to notice that they differ. The old seed had 16 minutes between them. If that beat needs to be obvious, replace each once more on a later day.

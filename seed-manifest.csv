@@ -1,5 +1,5 @@
 name,folder,product_line,asset_usage,approval_status,tags,source,made_how,used_in,notes
-puppy-kibble-hero,Puppy food,Puppy food,Web hero,Approved,puppy; kibble; hero,P1,"P1 cropped 16:9 + logo. Upload with 2025 logo, then Replace with 2026 logo","C1 hook, practice answer","Replaced once during seeding (2025 logo, then 2026 logo) so Last replaced differs from Created. Not replaced again in Course 2"
+puppy-kibble-hero,Puppy food,Puppy food,Web hero,Approved,puppy; kibble; hero,P1,"P1 cropped 16:9 + logo. Upload with 2025 logo, then Replace with 2026 logo","C1 hook, practice answer","Replaced once during seeding (2025 logo, then 2026 logo) so Last replaced differs from Created. Not replaced again in Course 2. Public ID is puppy_kibble_hero (see log F9)"
 puppy-kibble-hero-alt,Puppy food,Puppy food,Web hero,In review,puppy; kibble; hero,P2,P2 cropped 16:9 + 2026 logo,C1 practice decoy,"Right product and usage, wrong status"
 puppy-kibble-social-1x1,Puppy food,Puppy food,Social,Approved,puppy; kibble; social,P1,P1 cropped 1:1 + 2026 logo,C1 library; C2 folder view,Must NOT come back for the search 'kibble hero'
 puppy-kibble-email-banner,Puppy food,Puppy food,Email banner,Approved,puppy; kibble; email,P1,P1 cropped 3:1 + 2026 logo,"C1 library, warmup Q1; C2 folder view",Must NOT come back for the search 'kibble hero'
